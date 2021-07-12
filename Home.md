@@ -1,3 +1,3 @@
 Welcome to the MoveDor wiki!
 
-[Imagem](imgs/cenarioIsometrico.png)
+[Imagem](https://github.com/isaac36/MoveDor/blob/main/imgs/cenarioIsometrico.jpg)
